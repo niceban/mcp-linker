@@ -21,6 +21,8 @@
 
 ## ✨ Features
 
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
+
 - **Local Sync** — Sync MCP server configs across multiple clients
 - **600+ Curated MCP Servers** — Built-in marketplace with sequential-thinking, desktop-commander, and more
 - **Multi-Client Support** — Claude Desktop/Code, Cursor, VS Code, Cline, Windsurf, Codex, Roo Code. [see Detail](./docs/clients.md)
